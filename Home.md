@@ -2,6 +2,7 @@
 
  * 1x FOSDEM branded camera box (for streaming the video captured in the room)
  * 1x FOSDEM branded presenter box (for streaming slides and optionally audio from the presenter's laptop)
+ * **Hint: The presenter box takes only VGA in. FOSDEM does not supply * to VGA adapters. Please provide those yourself!**
  * 1x Sony HXR-NX[0-9]? camera with power supply
  * 1x tripod for mounting the camera
  * **TODO: CHECK** 2x XLR cable for feeding the speaker's microphone into the camera XLR inputs
@@ -15,7 +16,7 @@
  * 2x audio cable shielded stereo unbalanced 3.5mm jack male <-> 6.5mm jack male
 
 # The presenter box
-**Hint: The presenter box takes only VGA in. FOSDEM does not supply * to VGA adapters. Please provide those yourself!**
+
 
  * Connect the speaker's laptop VGA OUT to the presenter box VGA IN connector (left) using a FOSDEM supplied VGA cable.
  * Connect the presenter box VGA OUT connector (right) to the projection system using a FOSDEM supplied VGA cable.
