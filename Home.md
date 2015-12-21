@@ -72,4 +72,7 @@ Video operations center can be reached most efficiently at irc.freenode.net #fos
  * Open any html5 enabled web browser.
  * Navigate to https://videocut.fosdem.org .
  * Authenticate using the credentials you received from your devroom manager, or from the volunteer manager.
- * **TODO** Select start point and end point. Submit.
+ * **TODO** Select presentation.
+ * Select start point.
+ * Select end point.
+ * Submit.
