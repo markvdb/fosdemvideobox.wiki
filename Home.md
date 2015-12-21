@@ -46,7 +46,7 @@
 
 ## Is everything working fine?
 
-### Checking the streaming output:
+### Checking the public streaming output:
  * Navigate to **TODO: video stream url**.
   * camera stream?
   * speaker microphone sound? **TODO: needs headphones**
@@ -55,9 +55,21 @@
 
 ### Checking the local output
  * presenter box lcd screen
+  * network uplink
+  * (optional) audio volume meter
+  * slide
  * video box lcd screen
+  * network uplink
+  * audio volume meter
+  * image from stream every 5s
 
 ### Help! Something is wrong!
 Don't worry. Video streams from all rooms are being centrally monitored. Chances are we have already noticed.
 
 Video operations center can be reached most efficiently at irc.freenode.net #fosdem-video , nick Thulinma.
+
+### Slicing the stream into presentations
+ * Open any html5 enabled web browser.
+ * Navigate to https://videocut.fosdem.org .
+ * Authenticate using the credentials you received from your devroom manager, or from the volunteer manager.
+ * **TODO** Select start point and end point. Submit.
