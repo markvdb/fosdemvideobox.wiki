@@ -21,7 +21,7 @@
 
 # Cabling
 ## Presenter box
- * Connect the presenter box PSU IN connector to an AC outlet using a PSU cable.
+ * Connect the presenter box PSU IN connector to an AC outlet.
  * Connect the speaker's laptop VGA OUT to the presenter box VGA IN connector (left).
  * Connect the presenter box VGA OUT connector (right) to the projection system.
  * (optional) Connect the speaker's laptop AUDIO OUT to the presenter box AUDIO IN (left). Use a FOSDEM supplied jack stereo <-> mini jack stereo cable.
@@ -30,6 +30,13 @@
 
 ## Camera box
  * Connect the camera to the AC outlet.
+ * Connect the presenter box PSU IN connector to an AC outlet.
  * Connect the XLR cables to the camera's XLR IN.
  * Connect the camera HDMI OUT to the camera box HDMI IN.
  * Connect any camera box ETHERNET to any presenter box ETHERNET.
+
+## Boot procedure
+ * Switch on the presenter box.
+ * Verify that you get network status information on the presenter box lcd screen.
+ * Switch on the camera box.
+ * Verify that you get network status information on the camera box lcd screen.
