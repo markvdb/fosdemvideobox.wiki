@@ -70,7 +70,7 @@ Video operations center can be reached most efficiently at irc.freenode.net #fos
 
 ### Slicing the stream into presentations
  * Open any html5 enabled web browser.
- * Navigate to https://videocut.fosdem.org .
+ * Navigate to **TODO** https://videocut.fosdem.org .
  * Authenticate using the credentials you received from your devroom manager, or from the volunteer manager.
  * **TODO** Select presentation.
  * Select start point.
