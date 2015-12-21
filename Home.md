@@ -2,7 +2,7 @@
 ## Hardware
  * 1x FOSDEM branded camera box (for streaming the video captured in the room)
  * 1x FOSDEM branded presenter box (for streaming slides and optionally audio from the presenter's laptop)
- * **HINT: The presenter box takes only VGA in. FOSDEM does not supply * to VGA adapters. Please provide those yourself!**
+ * **HINT: The presenter box takes only VGA in. FOSDEM does not supply {HDMI-,Display,DVI, whatever}->VGA adapters. Please provide those yourself!**
  * 1x Sony HXR-NX[0-9]? camera with AC power supply
  * 1x tripod for mounting the camera
  * **TODO: CHECK** 2x XLR cable for feeding the speaker's microphone into the camera XLR inputs
