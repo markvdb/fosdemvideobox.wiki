@@ -1,7 +1,7 @@
 # What you get: checklist
 
- * 1x FOSDEM branded camera box for streaming the video captured in the room
- * 1x FOSDEM branded presenter box for streaming slides and possibly audio from the presenter's laptop
+ * 1x FOSDEM branded camera box (for streaming the video captured in the room)
+ * 1x FOSDEM branded presenter box (for streaming slides and optionally audio from the presenter's laptop)
  * 1x Sony HXR-NX[0-9]? camera with power supply
  * 1x tripod for mounting the camera
  * **TODO: CHECK** 2x XLR cable for feeding the speaker's microphone into the camera XLR inputs
