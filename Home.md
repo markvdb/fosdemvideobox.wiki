@@ -40,3 +40,14 @@
  * Verify that you get network status information on the presenter box lcd screen.
  * Switch on the camera box.
  * Verify that you get network status information on the camera box lcd screen.
+ * Switch on the camera.
+ * Switch on the speaker microphone.
+ * Switch on the speaker's laptop.
+
+## Check the output
+ * Navigate to **TODO: video stream url**.
+ * Check the output:
+  * camera stream?
+  * speaker microphone sound? **TODO: needs headphones**
+  * slides stream?
+  * speaker laptop sound? **TODO: needs headphones**
