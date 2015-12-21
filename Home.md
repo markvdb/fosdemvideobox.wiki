@@ -56,3 +56,8 @@
 ### Checking the local output
  * presenter box lcd screen
  * video box lcd screen
+
+### Help! Something is wrong!
+Don't worry. Video streams from all rooms are being centrally monitored. Chances are we have already noticed.
+
+Video operations center can be reached most efficiently at irc.freenode.net #fosdem-video , nick Thulinma.
