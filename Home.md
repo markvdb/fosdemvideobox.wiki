@@ -45,12 +45,14 @@
  * Switch on the speaker's laptop.
 
 ## Is everything working fine?
+
 ### Checking the streaming output:
  * Navigate to **TODO: video stream url**.
   * camera stream?
   * speaker microphone sound? **TODO: needs headphones**
   * slides stream?
   * speaker laptop sound? **TODO: needs headphones**
+
 ### Checking the local output
  * presenter box lcd screen
  * video box lcd screen
