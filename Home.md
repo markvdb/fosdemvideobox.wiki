@@ -15,9 +15,8 @@
  * 2x 1.8m PSU cable with CEE7/6 plug
  * 2x audio cable shielded stereo unbalanced 3.5mm jack male <-> 6.5mm jack male
 
-# The presenter box
-
-
+# Cabling
+## Presenter box
  * Connect the speaker's laptop VGA OUT to the presenter box VGA IN connector (left) using a FOSDEM supplied VGA cable.
  * Connect the presenter box VGA OUT connector (right) to the projection system using a FOSDEM supplied VGA cable.
  * (optional) Connect the speaker's laptop audio output to the presenter box AUDIO IN (left) using a FOSDEM supplied mini jack stereo <-> jack stereo cable.
