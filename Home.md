@@ -1,1 +1,6 @@
-Openscad hints for laser cutting case panels: http://www.tridimake.com/2014/11/how-to-use-openscad-4-children-and.html . Read the relevant comments! --Mark
+# The setup: overview
+
+Every room has two video boxes:
+ * a camera box processing the video captured in the room
+ * a presenter box capturing slides and possibly audio from the presenter's laptop
+
